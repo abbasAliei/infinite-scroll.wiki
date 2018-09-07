@@ -1,11 +1,17 @@
 # Welcome to the infinite-scroll wiki!
-
-**implement RecyclerView infinite scrolling behavior in several seconds !**
+    
+     
+implement RecyclerView infinite scrolling behavior in several seconds !
 
 
 ## copy the main files in your project
-at first you need to copy [InfiniteScrollProvider.java](https://github.com/abbasAliei/infinite-scroll/blob/master/infinitescrollprovider/src/main/java/com/abbas/ali/infinitescrollprovider/InfiniteScrollProvider.java) and [OnLoadMoreListener.java](https://github.com/abbasAliei/infinite-scroll/blob/master/infinitescrollprovider/src/main/java/com/abbas/ali/infinitescrollprovider/OnLoadMoreListener.java) classes in your project    
-which [placed here](https://github.com/abbasAliei/infinite-scroll/tree/master/infinitescrollprovider/src/main/java/com/abbas/ali/infinitescrollprovider)
+    
+    
+
+at first you need to copy [InfiniteScrollProvider.java](https://github.com/abbasAliei/infinite-scroll/blob/master/infinitescrollprovider/src/main/java/com/abbas/ali/infinitescrollprovider/InfiniteScrollProvider.java) and [OnLoadMoreListener.java](https://github.com/abbasAliei/infinite-scroll/blob/master/infinitescrollprovider/src/main/java/com/abbas/ali/infinitescrollprovider/OnLoadMoreListener.java) classes in your project which [placed here](https://github.com/abbasAliei/infinite-scroll/tree/master/infinitescrollprovider/src/main/java/com/abbas/ali/infinitescrollprovider)
+   
+   
+   
 
 ## setup your RecyclerView
    
@@ -30,7 +36,7 @@ enjoy !!
 Abbas Aliei    
 
 Email : info.abbasali8@gmail.com    
-github : github.com/abbasAliei
+github : [github.com/abbasAliei](https://github.com/abbasAliei)
       
          
     
